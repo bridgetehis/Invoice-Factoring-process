@@ -284,6 +284,7 @@
     (ok true)
   )
 )
+
 ;; Cancel invoice (only seller, only if not funded)
 (define-public (cancel-invoice (invoice-id uint))
   (let
