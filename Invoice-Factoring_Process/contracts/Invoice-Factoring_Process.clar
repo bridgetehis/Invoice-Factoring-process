@@ -230,6 +230,7 @@
     (ok true)
   )
 )
+
 ;; Repay invoice (buyer pays back)
 (define-public (repay-invoice (invoice-id uint))
   (let
