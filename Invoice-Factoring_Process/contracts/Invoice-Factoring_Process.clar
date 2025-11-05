@@ -120,7 +120,6 @@
     (err err-not-found)
   )
 )
-
 ;; Public Functions
 ;; Create a new invoice
 (define-public (create-invoice 
